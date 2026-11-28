@@ -4,18 +4,21 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#6636c5">
-  <title>Chapirulo | ¡Que empiece la diversión!</title>
-  <meta name="description" content="Vive una fiesta llena de risas con Chapirulo. Conoce nuestros shows infantiles desde 800 Bs: animación, magia, personajes y mucho más. Consultas al 78935960.">
+  <title>El Mundo Mágico de Yireh junto a Champirulo | Shows infantiles desde 300 Bs</title>
+  <meta name="description" content="El Mundo Mágico de Yireh junto a Champirulo: animación, magia, personajes y shows infantiles desde 300 Bs. Consulta al WhatsApp 78935960.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_BO">
-  <meta property="og:title" content="Chapirulo · ¡Que empiece la diversión!">
-  <meta property="og:description" content="Shows infantiles para compartir en familia. Conoce los paquetes y consulta tu fecha por WhatsApp.">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta property="og:title" content="El Mundo Mágico de Yireh junto a Champirulo">
+  <meta property="og:description" content="Magia, alegría y shows infantiles desde 300 Bs. Elige tu paquete y consulta tu fecha por WhatsApp.">
+  <meta property="og:image" content="https://chapirulo.github.io/assets/logo-yireh.webp">
+  <meta property="og:url" content="https://chapirulo.github.io/">
+  <link rel="canonical" href="https://chapirulo.github.io/">
+  <link rel="icon" href="assets/logo-yireh.webp" type="image/webp">
   <link rel="preload" href="assets/display.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="preload" href="assets/body.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="fiesta.css">
-  <script src="app.js" defer></script>
+  <link rel="stylesheet" href="styles.css?v=2">
+  <link rel="stylesheet" href="fiesta.css?v=2">
+  <script src="app.js?v=2" defer></script>
   <script src="fiesta.js" defer></script>
   <style>
     .package-body .package-whatsapp { align-self: center; justify-content: center; margin-top: 12px; padding: 8px 4px; color: #17663b; font-size: 12px; text-align: center; line-height: 1.5; min-height: 36px; }
@@ -37,15 +40,14 @@
 
   <header class="header">
     <div class="nav-shell container">
-      <a class="brand" href="#inicio" aria-label="Chapirulo, inicio">
-        <span class="brand-name">Chapirulo<span class="brand-dot">.</span></span>
-        <span class="brand-tag">SHOW INFANTIL & DIVERSIÓN</span>
+      <a class="brand" href="#inicio" aria-label="El Mundo Mágico de Yireh junto a Champirulo, inicio">
+        <img class="brand-logo" src="assets/logo-yireh.webp" width="220" height="220" alt=""><span class="brand-wordmark"><span class="brand-name">El Mundo Mágico de Yireh</span><span class="brand-tag">JUNTO A CHAMPIRULO</span></span>
       </a>
       <button class="menu-toggle" type="button" aria-controls="navigation" aria-expanded="false" aria-label="Abrir menú"><span></span><span></span></button>
       <nav class="navigation" id="navigation" aria-label="Navegación principal">
         <a href="#show">El show</a>
         <a href="#paquetes">Paquetes</a>
-        <a href="#galeria">Momentos</a>
+        <a href="#galeria">Momentos</a><a href="#servicios">Servicios</a>
         <a class="button button-dark nav-contact" href="#reservar">¡Quiero mi fiesta! <svg class="icon"><use href="#icon-arrow"/></svg></a>
       </nav>
     </div>
@@ -63,12 +65,12 @@
       </div>
       <div class="hero-inner container">
         <div class="hero-copy">
-          <p class="eyebrow"><span class="live-dot"></span> MOMENTOS PEQUEÑOS. RECUERDOS GIGANTES.</p>
-          <h1 id="hero-title">La fiesta<br>empieza con<br><span class="pink-text">una sonrisa<span class="period">.</span></span></h1>
-          <p class="hero-description">Magia, baile y un montón de risas. Con Chapirulo, la diversión se comparte en familia.</p>
+          <img class="hero-brand-logo" src="assets/logo-yireh.webp" alt="El Mundo Mágico de Yireh junto a Champirulo" width="220" height="220" fetchpriority="high"><p class="eyebrow"><span class="live-dot"></span> MAGIA, DIVERSIÓN Y ALEGRÍA PARA TUS EVENTOS</p>
+          <h1 id="hero-title">La fiesta empieza<br>con <span class="pink-text">una sonrisa.</span></h1>
+          <p class="hero-description">Con El Mundo Mágico de Yireh junto a Champirulo, la diversión se comparte en familia. Descubre nuestros shows desde 300 Bs.</p>
           <div class="hero-actions">
             <a class="button button-dark" href="#paquetes">Encuentra tu show <svg class="icon"><use href="#icon-arrow"/></svg></a>
-            <a class="text-link" href="https://wa.me/59178935960?text=Hola%2C%20Chapirulo.%20Quisiera%20informaci%C3%B3n%20para%20mi%20fiesta." target="_blank" rel="noopener noreferrer">Hablemos por WhatsApp <svg class="icon"><use href="#icon-whatsapp"/></svg></a>
+            <a class="text-link" href="https://wa.me/59178935960?text=Hola%2C%20Champirulo.%20Quisiera%20informaci%C3%B3n%20para%20mi%20fiesta." target="_blank" rel="noopener noreferrer">Hablemos por WhatsApp <svg class="icon"><use href="#icon-whatsapp"/></svg></a>
           </div>
           <div class="hero-footnote"><span class="mini-smile" aria-hidden="true">☺</span> Tú pones el motivo. Nosotros, las sonrisas.</div>
           <button class="magic-button" id="magic-button" type="button"><svg class="icon" aria-hidden="true"><use href="#icon-spark"/></svg> ¡Un toque de magia!</button>
@@ -76,11 +78,11 @@
         <div class="hero-art">
           <svg class="hero-star" aria-hidden="true"><use href="#icon-star"/></svg>
           <figure class="hero-photo">
-            <img src="assets/show-12.webp" alt="Chapirulo y su equipo compartiendo un cumpleaños con personajes y una familia" width="1500" height="1000" fetchpriority="high">
-            <figcaption><span class="photo-dot"></span> ¡ASÍ SE VIVE UNA FIESTA CON CHAPIRULO!</figcaption>
+            <img src="assets/show-12.webp" alt="Champirulo y su equipo compartiendo un cumpleaños con personajes y una familia" width="1500" height="1000" fetchpriority="high">
+            <figcaption><span class="photo-dot"></span> ¡ASÍ SE VIVE UNA FIESTA CON CHAMPIRULO!</figcaption>
           </figure>
           <div class="round-sticker" aria-hidden="true"><span>¡QUE EMPIECE<br>EL SHOW!</span><svg class="icon"><use href="#icon-spark"/></svg></div>
-          <figure class="team-snapshot"><img src="assets/show-02-small.webp" alt="El equipo de animación y baile de Chapirulo" width="720" height="488"><figcaption>El equipo de las sonrisas ♡</figcaption></figure>
+          <figure class="team-snapshot"><img src="assets/show-02-small.webp" alt="El equipo de animación y baile de Champirulo" width="720" height="488"><figcaption>El equipo de las sonrisas ♡</figcaption></figure>
           <svg class="doodle-loop" viewBox="0 0 100 65" fill="none" aria-hidden="true"><path d="M3 49c17-38 62-59 62-24 0 31-54 39-44 16S76 9 95 19M81 9l15 10-13 12"/></svg>
           <span class="confetti confetti-one" aria-hidden="true"></span><span class="confetti confetti-two" aria-hidden="true"></span>
         </div>
@@ -93,11 +95,11 @@
 
     <section class="show-section section-space container" id="show" aria-labelledby="show-title">
       <div class="section-heading">
-        <div><p class="eyebrow section-label">EL MUNDO DE CHAPIRULO</p><h2 id="show-title">Poquita seriedad.<br><span class="pink-text">Muchísima diversión.</span></h2></div>
+        <div><p class="eyebrow section-label">EL MUNDO MÁGICO DE YIREH</p><h2 id="show-title">Poquita seriedad.<br><span class="pink-text">Muchísima diversión.</span></h2></div>
         <p>Hay momentos para bailar, sorprenderse y reír juntos. Descubre todo lo que puede tener tu fiesta y elige el paquete que va contigo.</p>
       </div>
       <div class="experience-grid">
-        <article class="experience-card experience-yellow"><div class="experience-image"><img src="assets/show-05-small.webp" alt="Bailarinas de Chapirulo durante un show infantil" width="720" height="480" loading="lazy"><span class="number-label">01 / A BAILAR</span></div><div class="experience-text"><h3>La alegría se contagia</h3><p>Animación y baile para disfrutar en familia, con el equipo de Chapirulo.</p><svg class="icon" aria-hidden="true"><use href="#icon-spark"/></svg></div></article>
+        <article class="experience-card experience-yellow"><div class="experience-image"><img src="assets/show-05-small.webp" alt="Bailarinas de Champirulo durante un show infantil" width="720" height="480" loading="lazy"><span class="number-label">01 / A BAILAR</span></div><div class="experience-text"><h3>La alegría se contagia</h3><p>Animación y baile para disfrutar en familia, con el equipo de Champirulo.</p><svg class="icon" aria-hidden="true"><use href="#icon-spark"/></svg></div></article>
         <article class="experience-card experience-purple"><div class="experience-image"><img src="assets/show-08-small.webp" alt="Personajes y animadores en una fiesta temática" width="720" height="480" loading="lazy"><span class="number-label">02 / A SORPRENDERSE</span></div><div class="experience-text"><h3>Un toque de fantasía</h3><p>Magia y personajes para darle a la celebración ese toque especial.</p><svg class="icon" aria-hidden="true"><use href="#icon-spark"/></svg></div></article>
         <article class="experience-card experience-pink"><div class="experience-image"><img src="assets/show-06-small.webp" alt="Una integrante del equipo realizando pintacaritas a una niña" width="720" height="480" loading="lazy"><span class="number-label">03 / A IMAGINAR</span></div><div class="experience-text"><h3>Caritas llenas de color</h3><p>El Show Especial incluye pintacaritas para 25 niños. ¡La imaginación también se pinta!</p><svg class="icon" aria-hidden="true"><use href="#icon-spark"/></svg></div></article>
       </div>
@@ -106,61 +108,75 @@
 
     <section class="packages-section section-space" id="paquetes" aria-labelledby="packages-title">
       <div class="container">
-        <div class="center-heading"><p class="eyebrow section-label">TRES FORMAS DE PASARLA INCREÍBLE</p><h2 id="packages-title">Tu fiesta. <span class="purple-text">Tu show.</span></h2><p>Elige cuánta diversión quieres invitar.</p></div>
+        <div class="center-heading"><p class="eyebrow section-label">CUATRO FORMAS DE PASARLA INCREÍBLE</p><h2 id="packages-title">Tu fiesta. <span class="purple-text">Tu show.</span></h2><p>Elige cuánta diversión quieres invitar.</p></div>
         <div class="packages-grid">
+          <article class="package-card package-hour">
+            <div class="package-top"><span class="package-kicker">UNA HORA DE ALEGRÍA</span><svg class="package-symbol" aria-hidden="true"><use href="#icon-clock"/></svg><h3>Show de 1 hora</h3><p class="package-subtitle">Animación para tu celebración</p><p class="price"><span>300</span> <span class="currency">Bs</span></p><p class="duration"><svg class="icon" aria-hidden="true"><use href="#icon-clock"/></svg> 1 hora</p></div>
+            <div class="package-body"><p class="team-detail">Animador</p><ul class="feature-list"><li>Animación</li><li>Sonido</li></ul><a class="button button-outline package-select" href="#reservar" data-plan="hora">Elegir este show <svg class="icon"><use href="#icon-arrow"/></svg></a><a class="text-link package-whatsapp" href="https://wa.me/59178935960?text=Hola%2C%20Champirulo.%20Estoy%20interesado%20en%20el%20Show%20de%201%20hora%20(300%20Bs).%20%C2%BFMe%20podr%C3%ADan%20brindar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener noreferrer" aria-label="Consultar por WhatsApp sobre Show de 1 hora"><svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"/></svg> Consultar por WhatsApp</a></div>
+          </article>
           <article class="package-card package-small">
             <div class="package-top"><span class="package-kicker">PARA COMPARTIR EN FAMILIA</span><span class="package-symbol" aria-hidden="true">☺</span><h3>Show pequeño</h3><p class="package-subtitle">Familiar</p><p class="price"><span>800</span> <span class="currency">Bs</span></p><p class="duration"><svg class="icon" aria-hidden="true"><use href="#icon-clock"/></svg> 2 horas con 30 minutos</p></div>
             <div class="package-body"><p class="team-detail">1 animador + 1 bailarina</p><ul class="feature-list"><li>Sonido y micrófonos</li><li>Luces de colores</li><li>Magia infantil</li><li>Burbujas</li></ul><a class="button button-outline package-select" href="#reservar" data-plan="pequeno">Elegir este show <svg class="icon"><use href="#icon-arrow"/></svg></a>
-              <a class="text-link package-whatsapp" href="https://wa.me/59178935960?text=Hola%2C%20Chapirulo.%20Estoy%20interesado%20en%20el%20Show%20peque%C3%B1o%20(familiar).%20%C2%BFMe%20podr%C3%ADan%20brindar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener noreferrer" aria-label="Consultar por WhatsApp sobre Show pequeño (familiar)"><svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"/></svg> Consultar por WhatsApp</a></div>
+              <a class="text-link package-whatsapp" href="https://wa.me/59178935960?text=Hola%2C%20Champirulo.%20Estoy%20interesado%20en%20el%20Show%20peque%C3%B1o%20(familiar).%20%C2%BFMe%20podr%C3%ADan%20brindar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener noreferrer" aria-label="Consultar por WhatsApp sobre Show pequeño (familiar)"><svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"/></svg> Consultar por WhatsApp</a></div>
           </article>
           <article class="package-card package-full">
             <div class="package-top"><span class="package-kicker">PARA CELEBRAR SIN PAUSA</span><svg class="package-symbol" aria-hidden="true"><use href="#icon-star"/></svg><h3>Show completo</h3><p class="package-subtitle">La diversión sigue y sigue</p><p class="price"><span>1300</span> <span class="currency">Bs</span></p><p class="duration"><svg class="icon" aria-hidden="true"><use href="#icon-clock"/></svg> ¡Toda la fiesta!</p></div>
             <div class="package-body"><p class="team-detail">1 animador + 2 bailarinas</p><ul class="feature-list"><li>Sonido y micrófonos</li><li>Escenario y luces de colores</li><li>Magia</li><li>Muñecos Disney</li><li>Figuras con globos</li><li>Burbujas</li></ul><a class="button button-dark package-select" href="#reservar" data-plan="completo">Elegir este show <svg class="icon"><use href="#icon-arrow"/></svg></a>
-              <a class="text-link package-whatsapp" href="https://wa.me/59178935960?text=Hola%2C%20Chapirulo.%20Estoy%20interesado%20en%20el%20Show%20completo.%20%C2%BFMe%20podr%C3%ADan%20brindar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener noreferrer" aria-label="Consultar por WhatsApp sobre Show completo"><svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"/></svg> Consultar por WhatsApp</a></div>
+              <a class="text-link package-whatsapp" href="https://wa.me/59178935960?text=Hola%2C%20Champirulo.%20Estoy%20interesado%20en%20el%20Show%20completo.%20%C2%BFMe%20podr%C3%ADan%20brindar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener noreferrer" aria-label="Consultar por WhatsApp sobre Show completo"><svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"/></svg> Consultar por WhatsApp</a></div>
           </article>
           <article class="package-card package-special">
             <div class="package-top"><span class="package-kicker">¡AQUÍ CELEBRAMOS A LO GRANDE!</span><svg class="package-symbol" aria-hidden="true"><use href="#icon-spark"/></svg><h3>Show especial</h3><p class="package-subtitle">Una fiesta con todo el color</p><p class="price"><span>1800</span> <span class="currency">Bs</span></p><p class="duration"><svg class="icon" aria-hidden="true"><use href="#icon-clock"/></svg> ¡Toda la fiesta!</p></div>
             <div class="package-body"><p class="team-detail">2 payasos divertidos + 2 bailarinas</p><ul class="feature-list"><li>Sonido y micrófonos</li><li>Escenario y luces de colores</li><li>Magia</li><li>Muñecos Disney según temática</li><li>Figuras con globos</li><li>Burbujas gigantes</li><li>Hora loca <span class="feature-detail">Robot de luces, confetis y pistolas de burbujas</span></li><li>Pintacaritas para 25 niños</li></ul><a class="button button-outline package-select" href="#reservar" data-plan="especial">Elegir este show <svg class="icon"><use href="#icon-arrow"/></svg></a>
-              <a class="text-link package-whatsapp" href="https://wa.me/59178935960?text=Hola%2C%20Chapirulo.%20Estoy%20interesado%20en%20el%20Show%20especial.%20%C2%BFMe%20podr%C3%ADan%20brindar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener noreferrer" aria-label="Consultar por WhatsApp sobre Show especial"><svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"/></svg> Consultar por WhatsApp</a></div>
+              <a class="text-link package-whatsapp" href="https://wa.me/59178935960?text=Hola%2C%20Champirulo.%20Estoy%20interesado%20en%20el%20Show%20especial.%20%C2%BFMe%20podr%C3%ADan%20brindar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener noreferrer" aria-label="Consultar por WhatsApp sobre Show especial"><svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"/></svg> Consultar por WhatsApp</a></div>
           </article>
         </div>
-        <p class="package-note"><svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"/></svg> ¿Aún no sabes cuál elegir? <a href="https://wa.me/59178935960?text=Hola%2C%20Chapirulo.%20Me%20gustar%C3%ADa%20que%20me%20ayudes%20a%20elegir%20un%20show%20para%20mi%20fiesta." target="_blank" rel="noopener noreferrer">Cuéntanos cómo imaginas tu fiesta.</a></p>
+        <p class="package-note"><svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"/></svg> ¿Aún no sabes cuál elegir? <a href="https://wa.me/59178935960?text=Hola%2C%20Champirulo.%20Me%20gustar%C3%ADa%20que%20me%20ayudes%20a%20elegir%20un%20show%20para%20mi%20fiesta." target="_blank" rel="noopener noreferrer">Cuéntanos cómo imaginas tu fiesta.</a></p>
       </div>
     </section>
 
     <section class="gallery-section section-space container" id="galeria" aria-labelledby="gallery-title">
-      <div class="section-heading"><div><p class="eyebrow section-label">DEL ESCENARIO AL RECUERDO</p><h2 id="gallery-title">Las fotos también<br><span class="pink-text">se ríen.</span></h2></div><p>Nuestro equipo, los personajes y esos momentos que dan ganas de volver a vivir. ¡Así se pasa con Chapirulo!</p></div>
+      <div class="section-heading"><div><p class="eyebrow section-label">DEL ESCENARIO AL RECUERDO</p><h2 id="gallery-title">Galería de <br><span class="pink-text">momentos mágicos.</span></h2></div><p>Nuestro equipo, los personajes y esos momentos que dan ganas de volver a vivir. ¡Así se pasa con Champirulo!</p></div>
       <div class="gallery-filters" role="group" aria-label="Filtrar fotografías"><button class="filter-button active" type="button" data-filter="todos" aria-pressed="true">Todo el show</button><button class="filter-button" type="button" data-filter="equipo" aria-pressed="false">El equipo</button><button class="filter-button" type="button" data-filter="personajes" aria-pressed="false">Personajes</button><button class="filter-button" type="button" data-filter="pintacaritas" aria-pressed="false">Pintacaritas</button></div>
-      <div class="gallery-grid" id="gallery-grid" aria-label="Galería de Chapirulo"></div>
+      <div class="gallery-grid" id="gallery-grid" aria-label="Galería de Champirulo"></div>
       <p class="sr-only" id="gallery-status" aria-live="polite"></p>
       <div class="gallery-more"><button class="button button-outline" id="gallery-more" type="button">Más momentos felices <span aria-hidden="true">+</span></button></div>
-      <noscript><p>Descubre algunos momentos del show:</p><div class="noscript-gallery"><img src="assets/show-12-small.webp" alt="Fiesta de cumpleaños con Chapirulo" loading="lazy"><img src="assets/show-02-small.webp" alt="Equipo de animación" loading="lazy"><img src="assets/show-06-small.webp" alt="Pintacaritas" loading="lazy"></div></noscript>
+      <noscript><p>Descubre algunos momentos del show:</p><div class="noscript-gallery"><img src="assets/show-12-small.webp" alt="Fiesta de cumpleaños con Champirulo" loading="lazy"><img src="assets/show-02-small.webp" alt="Equipo de animación" loading="lazy"><img src="assets/show-06-small.webp" alt="Pintacaritas" loading="lazy"></div></noscript>
     </section>
 
+    <section class="extras-section section-space container" id="servicios" aria-labelledby="extras-title">
+      <div class="center-heading"><p class="eyebrow section-label">HAZ TU FIESTA A TU MANERA</p><h2 id="extras-title">Un mundo de <span class="purple-text">diversión.</span></h2><p>Estos son algunos de los servicios disponibles según el show elegido. Consúltanos si quieres personalizar tu celebración.</p></div>
+      <div class="service-grid"><article class="service-tile"><span aria-hidden="true">🎤</span><h3>Animación y sonido</h3><p>Juegos, música y participación.</p></article><article class="service-tile"><span aria-hidden="true">✨</span><h3>Magia infantil</h3><p>Sorpresas y momentos de fantasía.</p></article><article class="service-tile"><span aria-hidden="true">💃</span><h3>Baile y luces</h3><p>Ritmo, energía y color.</p></article><article class="service-tile"><span aria-hidden="true">🎭</span><h3>Personajes</h3><p>Diversión según la temática.</p></article><article class="service-tile"><span aria-hidden="true">🫧</span><h3>Burbujas</h3><p>Un toque mágico para los peques.</p></article><article class="service-tile"><span aria-hidden="true">🎈</span><h3>Globoflexia</h3><p>Figuras llenas de imaginación.</p></article><article class="service-tile"><span aria-hidden="true">🎨</span><h3>Pintacaritas</h3><p>Color y creatividad para los niños.</p></article><article class="service-tile"><span aria-hidden="true">🎉</span><h3>Hora loca</h3><p>Luces, confeti y mucha alegría.</p></article></div>
+      <div class="extra-cta"><a class="button button-dark" href="https://wa.me/59178935960?text=Hola%2C%20Champirulo.%20Quisiera%20consultar%20sobre%20los%20servicios%20y%20personalizar%20mi%20fiesta." target="_blank" rel="noopener noreferrer">Consulta por un show personalizado <svg class="icon"><use href="#icon-whatsapp"/></svg></a></div>
+    </section>
+    <section class="trust-section section-space" aria-labelledby="trust-title"><div class="container">
+      <div class="center-heading"><p class="eyebrow section-label">CELEBREMOS JUNTOS</p><h2 id="trust-title">¿Por qué <span class="pink-text">elegirnos?</span></h2></div>
+      <div class="trust-grid"><article class="trust-tile"><span>01</span><h3>Shows para cada celebración</h3><p>Cuatro opciones para distintos presupuestos y momentos.</p></article><article class="trust-tile"><span>02</span><h3>Un equipo lleno de alegría</h3><p>Animación, baile, magia y personajes según el paquete.</p></article><article class="trust-tile"><span>03</span><h3>Momentos en familia</h3><p>Actividades pensadas para compartir y disfrutar.</p></article><article class="trust-tile"><span>04</span><h3>Contacto directo</h3><p>Consulta tu fecha y coordina los detalles por WhatsApp.</p></article></div>
+      <div class="feedback"><div><h3>¿Ya celebraste con nosotros?</h3><p>Nos encantaría conocer tu experiencia y seguir llenando de magia las fiestas.</p></div><a class="button button-outline" href="https://wa.me/59178935960?text=Hola%2C%20Champirulo.%20Quiero%20compartir%20mi%20experiencia%20con%20el%20show." target="_blank" rel="noopener noreferrer">Comparte tu experiencia <svg class="icon"><use href="#icon-whatsapp"/></svg></a></div>
+    </div></section>
     <section class="contact-section section-space" id="reservar" aria-labelledby="contact-title">
       <div class="contact-shape" aria-hidden="true"></div>
       <div class="contact-grid container">
-        <div class="contact-copy"><p class="eyebrow section-label">EL PRIMER PASO PARA UNA GRAN FIESTA</p><h2 id="contact-title">La próxima<br>sonrisa puede<br>ser la <span>tuya.</span></h2><p>Cuéntanos qué estás preparando. Coordinamos los detalles y consultamos la disponibilidad para tu fecha por WhatsApp.</p><a class="contact-phone" href="https://wa.me/59178935960?text=Hola%2C%20Chapirulo.%20Quisiera%20consultar%20por%20un%20show%20infantil." target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"/></svg><span><small>HABLEMOS DE TU FIESTA</small>78935960</span><svg class="icon" aria-hidden="true"><use href="#icon-arrow"/></svg></a><svg class="contact-star" aria-hidden="true"><use href="#icon-star"/></svg></div>
+        <div class="contact-copy"><p class="eyebrow section-label">EL PRIMER PASO PARA UNA GRAN FIESTA</p><h2 id="contact-title">La próxima<br>sonrisa puede<br>ser la <span>tuya.</span></h2><p>Escríbenos directamente por WhatsApp o, si prefieres, utiliza el formulario opcional para preparar tu consulta. Coordinamos contigo la fecha y los detalles.</p><a class="contact-phone" href="https://wa.me/59178935960?text=Hola%2C%20Champirulo.%20Quisiera%20consultar%20por%20un%20show%20infantil." target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"/></svg><span><small>HABLEMOS DE TU FIESTA</small>78935960</span><svg class="icon" aria-hidden="true"><use href="#icon-arrow"/></svg></a><svg class="contact-star" aria-hidden="true"><use href="#icon-star"/></svg></div>
         <form class="reservation-form" id="reservation-form">
-          <div class="form-intro"><span class="form-step">¡HAGAMOS QUE SUCEDA!</span><h3>Cuéntanos tu plan</h3><p>Completa lo que ya tengas decidido.</p></div>
+          <div class="form-intro"><span class="form-step">¡HAGAMOS QUE SUCEDA!</span><h3>Cuéntanos tu plan</h3><p>Formulario opcional: completa lo que ya tengas decidido.</p></div>
           <div class="field"><label for="name">Tu nombre <span aria-hidden="true">*</span></label><input id="name" name="name" autocomplete="given-name" maxlength="80" placeholder="¿Con quién tenemos el gusto?" required></div>
-          <div class="field"><label for="plan">¿Qué show te gusta?</label><select name="plan" id="plan"><option value="consulta">Todavía no sé, ayúdenme a elegir</option><option value="pequeno">Show pequeño (familiar) · 800 Bs</option><option value="completo">Show completo · 1300 Bs</option><option value="especial">Show especial · 1800 Bs</option></select></div>
+          <div class="field"><label for="plan">¿Qué show te gusta?</label><select name="plan" id="plan"><option value="consulta">Todavía no sé, ayúdenme a elegir</option><option value="hora">Show de 1 hora · 300 Bs</option><option value="pequeno">Show pequeño (familiar) · 800 Bs</option><option value="completo">Show completo · 1300 Bs</option><option value="especial">Show especial · 1800 Bs</option></select></div>
           <div class="selected-plan" id="selected-plan" aria-live="polite"><svg class="icon" aria-hidden="true"><use href="#icon-spark"/></svg><span>Encontraremos el show para tu celebración.</span></div>
           <div class="form-row"><div class="field"><label for="date">Fecha <span class="optional">(opcional)</span></label><input id="date" name="date" type="date"></div><div class="field"><label for="place">Lugar <span class="optional">(opcional)</span></label><input id="place" name="place" placeholder="Ciudad o salón" maxlength="150"></div></div>
           <div class="field"><label for="details">Un poquito más de tu fiesta <span class="optional">(opcional)</span></label><textarea id="details" name="details" rows="3" maxlength="600" placeholder="Temática, horario, motivo de la celebración…"></textarea></div>
           <button class="button button-dark submit-button" type="submit">Consultar por WhatsApp <svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"/></svg></button>
-          <p class="form-note" id="form-note" aria-live="polite">Se abrirá WhatsApp con tu consulta. La reserva y disponibilidad se confirman al coordinar con Chapirulo.</p>
+          <p class="form-note" id="form-note" aria-live="polite">Se abrirá WhatsApp con tu consulta. La reserva y disponibilidad se confirman al coordinar con Champirulo.</p>
           <noscript><p><a href="https://wa.me/59178935960" target="_blank" rel="noopener noreferrer">Abrir WhatsApp para consultar</a></p></noscript>
         </form>
       </div>
     </section>
 
-    <section class="faq-section section-space container" aria-labelledby="faq-title"><div class="faq-heading"><p class="eyebrow section-label">ANTES DE QUE EMPIECE EL SHOW</p><h2 id="faq-title">Por si te lo<br>preguntabas<span class="pink-text">…</span></h2></div><div class="faq-list"><details><summary>¿Cuánto dura cada show?<span aria-hidden="true">+</span></summary><p>El Show Pequeño tiene una duración de 2 horas con 30 minutos. El Show Completo y el Show Especial son para toda la fiesta. Coordinamos contigo el horario del evento por WhatsApp.</p></details><details><summary>¿Qué paquete incluye pintacaritas y hora loca?<span aria-hidden="true">+</span></summary><p>El Show Especial incluye pintacaritas para 25 niños y hora loca con robot de luces, confetis y pistolas de burbujas. También incluye burbujas gigantes y muñecos Disney según la temática.</p></details><details><summary>¿Cómo consulto mi fecha o reservo?<span aria-hidden="true">+</span></summary><p>Escríbenos al WhatsApp 78935960 o completa el formulario de esta página para preparar tu mensaje. Cuéntanos la fecha, el lugar y el show que te interesa; coordinamos contigo la disponibilidad y los detalles de la reserva.</p></details></div></section>
+    <section class="faq-section section-space container" aria-labelledby="faq-title"><div class="faq-heading"><p class="eyebrow section-label">ANTES DE QUE EMPIECE EL SHOW</p><h2 id="faq-title">Por si te lo<br>preguntabas<span class="pink-text">…</span></h2></div><div class="faq-list"><details><summary>¿Cuánto dura cada show?<span aria-hidden="true">+</span></summary><p>El Show de 1 hora tiene una duración de 60 minutos e incluye animador y sonido. El Show Pequeño tiene una duración de 2 horas con 30 minutos. El Show Completo y el Show Especial son para toda la fiesta. Coordinamos contigo el horario del evento por WhatsApp.</p></details><details><summary>¿Qué paquete incluye pintacaritas y hora loca?<span aria-hidden="true">+</span></summary><p>El Show Especial incluye pintacaritas para 25 niños y hora loca con robot de luces, confetis y pistolas de burbujas. También incluye burbujas gigantes y muñecos Disney según la temática.</p></details><details><summary>¿Cómo consulto mi fecha o reservo?<span aria-hidden="true">+</span></summary><p>Escríbenos al WhatsApp 78935960 o completa el formulario de esta página para preparar tu mensaje. Cuéntanos la fecha, el lugar y el show que te interesa; coordinamos contigo la disponibilidad y los detalles de la reserva.</p></details></div></section>
   </main>
 
-  <footer class="footer"><div class="container"><div class="footer-main"><a class="brand" href="#inicio" aria-label="Chapirulo, volver al inicio"><span class="brand-name">Chapirulo<span class="brand-dot">.</span></span><span class="brand-tag">SHOW INFANTIL & DIVERSIÓN</span></a><p>Que nunca falten motivos<br>para celebrar y sonreír.</p><a class="footer-contact" href="https://wa.me/59178935960" target="_blank" rel="noopener noreferrer">WhatsApp · 78935960 <svg class="icon"><use href="#icon-arrow"/></svg></a></div><div class="footer-bottom"><span>© <span id="year">2026</span> Chapirulo. Hecho para celebrar.</span><a href="#inicio">Volver arriba ↑</a></div></div></footer>
+  <footer class="footer"><div class="container"><div class="footer-main"><a class="brand" href="#inicio" aria-label="El Mundo Mágico de Yireh junto a Champirulo, volver al inicio"><img class="brand-logo" src="assets/logo-yireh.webp" width="220" height="220" alt=""><span class="brand-wordmark"><span class="brand-name">El Mundo Mágico de Yireh</span><span class="brand-tag">JUNTO A CHAMPIRULO</span></span></a><p>Que nunca falten motivos<br>para celebrar y sonreír.</p><a class="footer-contact" href="https://wa.me/59178935960" target="_blank" rel="noopener noreferrer">WhatsApp · 78935960 <svg class="icon"><use href="#icon-arrow"/></svg></a></div><div class="footer-bottom"><span>© <span id="year">2026</span> El Mundo Mágico de Yireh junto a Champirulo. Hecho para celebrar.</span><a href="#inicio">Volver arriba ↑</a></div></div></footer>
 
-  <a class="floating-whatsapp" href="https://wa.me/59178935960?text=Hola%2C%20Chapirulo.%20Quisiera%20informaci%C3%B3n%20sobre%20tus%20shows." target="_blank" rel="noopener noreferrer" aria-label="Consultar por WhatsApp al 78935960"><svg class="icon"><use href="#icon-whatsapp"/></svg><span>¡Hablemos!</span></a>
+  <a class="floating-whatsapp" href="https://wa.me/59178935960?text=Hola%2C%20Champirulo.%20Quisiera%20informaci%C3%B3n%20sobre%20tus%20shows." target="_blank" rel="noopener noreferrer" aria-label="Consultar por WhatsApp al 78935960"><svg class="icon"><use href="#icon-whatsapp"/></svg><span>¡Reserva por WhatsApp!</span></a>
   <button class="motion-toggle" id="motion-toggle" type="button" aria-pressed="false" aria-label="Pausar las animaciones decorativas"><span class="motion-symbol" aria-hidden="true">Ⅱ</span><span class="motion-label">Pausar efectos</span></button>
 
   <dialog class="lightbox" id="lightbox" aria-labelledby="lightbox-caption"><div class="lightbox-shell"><button class="lightbox-close" type="button" aria-label="Cerrar fotografía">×</button><button class="lightbox-prev" type="button" aria-label="Fotografía anterior">←</button><figure><img id="lightbox-image" src="assets/show-12.webp" alt=""><figcaption id="lightbox-caption"></figcaption></figure><button class="lightbox-next" type="button" aria-label="Fotografía siguiente">→</button><span class="lightbox-counter" id="lightbox-counter"></span></div></dialog>

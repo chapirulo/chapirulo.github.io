@@ -3,17 +3,18 @@
 
   const whatsappNumber = '59178935960';
   const plans = Object.freeze({
+    hora: { name: 'Show de 1 hora', price: 300, duration: '1 hora' },
     pequeno: { name: 'Show pequeño (familiar)', price: 800, duration: '2 horas con 30 minutos' },
     completo: { name: 'Show completo', price: 1300, duration: 'Toda la fiesta' },
     especial: { name: 'Show especial', price: 1800, duration: 'Toda la fiesta' }
   });
   const photos = [
-    { id: 12, category: 'personajes', caption: 'Cumpleaños con Chapirulo y sus personajes', position: 'center' },
+    { id: 12, category: 'personajes', caption: 'Cumpleaños con Champirulo y sus personajes', position: 'center' },
     { id: 2, category: 'equipo', caption: 'El equipo de las sonrisas', position: 'center' },
     { id: 8, category: 'personajes', caption: 'La fantasía se suma a la fiesta', position: 'center' },
     { id: 6, category: 'pintacaritas', caption: 'Un poquito de color y mucha imaginación', position: 'center' },
     { id: 14, category: 'personajes', caption: 'Cada temática tiene su magia', position: 'center 30%' },
-    { id: 21, category: 'equipo', caption: 'Chapirulo, listo para celebrar', position: 'center 30%' },
+    { id: 21, category: 'equipo', caption: 'Champirulo, listo para celebrar', position: 'center 30%' },
     { id: 1, category: 'equipo', caption: '¡Que empiece el show!', position: 'center' },
     { id: 4, category: 'equipo', caption: 'Momentos para compartir en familia', position: 'center' },
     { id: 5, category: 'equipo', caption: 'Baile y alegría en el escenario', position: 'center' },
@@ -27,7 +28,7 @@
     { id: 18, category: 'equipo', caption: 'Risas detrás de cada celebración', position: 'center 35%' },
     { id: 19, category: 'equipo', caption: 'El equipo se suma a tu temática', position: 'center 35%' },
     { id: 20, category: 'personajes', caption: 'Un show para imaginar', position: 'center 35%' },
-    { id: 3, category: 'equipo', caption: '¡Somos el equipo de Chapirulo!', position: 'center' },
+    { id: 3, category: 'equipo', caption: '¡Somos el equipo de Champirulo!', position: 'center' },
     { id: 22, category: 'equipo', caption: 'Un collage de momentos felices', position: 'center' }
   ];
 
@@ -188,7 +189,7 @@
     if (!form.reportValidity()) return;
     const data = new FormData(form);
     const plan = plans[data.get('plan')];
-    const message = [`Hola, Chapirulo. Soy ${data.get('name').trim()} y quisiera consultar por un show infantil.`];
+    const message = [`Hola, Champirulo. Soy ${data.get('name').trim()} y quisiera consultar por un show infantil.`];
     message.push(plan ? `Paquete: ${plan.name} (${plan.price} Bs).\nDuración: ${plan.duration}.` : 'Me gustaría que me orienten para elegir un paquete.');
     if (data.get('date')) message.push(`Fecha: ${prettyDate(data.get('date'))}.`);
     if (data.get('place').trim()) message.push(`Lugar: ${data.get('place').trim()}.`);
@@ -202,7 +203,7 @@
     fallback.target = '_blank';
     fallback.rel = 'noopener noreferrer';
     fallback.textContent = 'abre tu mensaje aquí';
-    formNote.append(fallback, document.createTextNode('. La reserva se confirma al coordinar con Chapirulo.'));
+    formNote.append(fallback, document.createTextNode('. La reserva se confirma al coordinar con Champirulo.'));
   });
   document.querySelector('#year').textContent = new Intl.DateTimeFormat('es-BO', { timeZone: 'America/La_Paz', year: 'numeric' }).format(new Date());
 })();
